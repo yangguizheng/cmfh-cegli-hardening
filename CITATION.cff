@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark package, please cite the associated paper."
+title: "Counterexample-Guided Lazy Interdiction for Cloud-Native Privilege Escalation Hardening"
+version: "1.0.0"
+date-released: "2026-12-30"
+repository-code: "https://github.com/yangguizheng/cmfh-cegli-hardening"
+license: "MIT"

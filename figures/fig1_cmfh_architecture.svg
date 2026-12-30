@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="519pt" height="258pt" viewBox="0 0 640 318">
+  <defs>
+    <!-- Crisp arrowheads -->
+    <marker id="arr-blk" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+
+  <!-- Clean white background -->
+  <rect x="0" y="0" width="640" height="318" fill="#FFFFFF"/>
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 1 (GREY): Cloud Policy Inputs & Normalization [x=8..134, y=8..288]-->
+  <!-- ======================================================================= -->
+  <g id="col1:inputs">
+    <rect x="8" y="8" width="126" height="280" rx="8" fill="#F6F7F9" stroke="#C5CBD3" stroke-width="1.0"/>
+    <!-- Solid header banner -->
+    <path d="M 8 16 Q 8 8 16 8 L 126 8 Q 134 8 134 16 L 134 40 L 8 40 Z" fill="#8C939D"/>
+    <text x="71" y="21.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#FFFFFF">Cloud Policy Inputs</text>
+    <text x="71" y="33.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#F1F5F9">&amp; Normalization</text>
+
+    <!-- Card 1a: Multi-cloud raw policy graph visual -->
+    <rect x="14" y="47" width="114" height="94" rx="6" fill="#FFFFFF" stroke="#B8C0CC" stroke-width="0.9"/>
+    <text x="71" y="59.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.4" font-weight="bold" fill="#1E293B">Policy State (IAM / RBAC)</text>
+
+    <!-- Mini raw authorization graph -->
+    <g id="icon:raw-graph">
+      <line x1="31" y1="80" x2="53" y2="73" stroke="#475569" stroke-width="1.0"/>
+      <line x1="31" y1="80" x2="51" y2="96" stroke="#475569" stroke-width="1.0"/>
+      <line x1="53" y1="73" x2="79" y2="76" stroke="#475569" stroke-width="1.0"/>
+      <line x1="51" y1="96" x2="79" y2="76" stroke="#475569" stroke-width="1.0"/>
+      <line x1="51" y1="96" x2="83" y2="100" stroke="#475569" stroke-width="1.0"/>
+      <line x1="79" y1="76" x2="108" y2="85" stroke="#C0392B" stroke-width="1.2"/>
+      <line x1="83" y1="100" x2="108" y2="85" stroke="#C0392B" stroke-width="1.2"/>
+      <!-- Nodes -->
+      <circle cx="31" cy="80" r="5.0" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.8"/>
+      <circle cx="53" cy="73" r="4.8" fill="#C4B5E0" stroke="#1E293B" stroke-width="0.8"/>
+      <circle cx="51" cy="96" r="4.8" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.8"/>
+      <circle cx="79" cy="76" r="5.0" fill="#F4C27F" stroke="#1E293B" stroke-width="0.8"/>
+      <circle cx="83" cy="100" r="4.8" fill="#C4B5E0" stroke="#1E293B" stroke-width="0.8"/>
+      <circle cx="108" cy="85" r="5.8" fill="#E88B8B" stroke="#991B1B" stroke-width="1.0"/>
+      <!-- Warning triangle on risky bridge -->
+      <polygon points="93,68.5 98.5,78 87.5,78" fill="#FACC15" stroke="#854D0E" stroke-width="0.75"/>
+      <text x="93" y="76.9" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.3" font-weight="bold" fill="#1E293B">!</text>
+    </g>
+
+    <!-- Micro node legend inside Card 1a -->
+    <rect x="18" y="109" width="106" height="27" rx="3.5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.65"/>
+    <circle cx="25" cy="117.5" r="3.1" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.6"/>
+    <text x="30.5" y="119.6" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#1E293B">Untrusted</text>
+    <circle cx="77" cy="117.5" r="3.1" fill="#E88B8B" stroke="#991B1B" stroke-width="0.7"/>
+    <text x="82.5" y="119.6" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#1E293B">Admin T</text>
+    <circle cx="25" cy="129.0" r="3.1" fill="#F4C27F" stroke="#1E293B" stroke-width="0.6"/>
+    <text x="30.5" y="131.1" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#1E293B">Pivot SA</text>
+    <circle cx="77" cy="129.0" r="3.1" fill="#C4B5E0" stroke="#1E293B" stroke-width="0.6"/>
+    <text x="82.5" y="131.1" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#1E293B">Role/Rule</text>
+
+    <!-- Arrow down -->
+    <line x1="71" y1="141" x2="71" y2="154" stroke="#1E293B" stroke-width="1.2" marker-end="url(#arr-blk)"/>
+
+    <!-- Card 1b: Manifest / Policy Parser -->
+    <rect x="14" y="156" width="114" height="29" rx="5" fill="#ECEEF5" stroke="#94A3B8" stroke-width="0.85"/>
+    <text x="71" y="168.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.3" font-weight="bold" fill="#1E293B">Unified CMFH</text>
+    <text x="71" y="179.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.4" fill="#334155">Compiler &amp; Weighting</text>
+
+    <!-- Arrow down -->
+    <line x1="71" y1="185" x2="71" y2="198" stroke="#1E293B" stroke-width="1.2" marker-end="url(#arr-blk)"/>
+
+    <!-- Card 1c: Two compact visual outputs side-by-side (Controls + Weights) -->
+    <rect x="14" y="200" width="54" height="79" rx="5" fill="#FFFFFF" stroke="#B8C0CC" stroke-width="0.85"/>
+    <!-- Matrix grid icon -->
+    <g transform="translate(22.5,207)">
+      <rect x="0" y="0" width="7" height="7" rx="1" fill="#6D9ED1"/>
+      <rect x="9" y="0" width="7" height="7" rx="1" fill="#DBEAFE"/>
+      <rect x="18" y="0" width="7" height="7" rx="1" fill="#93C5FD"/>
+      <rect x="27" y="0" width="7" height="7" rx="1" fill="#DBEAFE"/>
+      <rect x="0" y="9" width="7" height="7" rx="1" fill="#DBEAFE"/>
+      <rect x="9" y="9" width="7" height="7" rx="1" fill="#6D9ED1"/>
+      <rect x="18" y="9" width="7" height="7" rx="1" fill="#DBEAFE"/>
+      <rect x="27" y="9" width="7" height="7" rx="1" fill="#6D9ED1"/>
+      <rect x="0" y="18" width="7" height="7" rx="1" fill="#93C5FD"/>
+      <rect x="9" y="18" width="7" height="7" rx="1" fill="#DBEAFE"/>
+      <rect x="18" y="18" width="7" height="7" rx="1" fill="#6D9ED1"/>
+      <rect x="27" y="18" width="7" height="7" rx="1" fill="#93C5FD"/>
+    </g>
+    <text x="41" y="249.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.8" font-weight="bold" fill="#1E293B">Controls</text>
+    <text x="41" y="261.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.4" fill="#334155">Set C</text>
+    <text x="41" y="272.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#64748B">Multi-action</text>
+
+    <rect x="74" y="200" width="54" height="79" rx="5" fill="#FFFFFF" stroke="#B8C0CC" stroke-width="0.85"/>
+    <!-- Mini bar chart icon for disruption weights -->
+    <g transform="translate(82.5,208)">
+      <line x1="0" y1="26" x2="37" y2="26" stroke="#64748B" stroke-width="0.8"/>
+      <rect x="3" y="15" width="7" height="11" rx="1" fill="#7FB3E6"/>
+      <rect x="14" y="8" width="7" height="18" rx="1" fill="#E88B8B"/>
+      <rect x="25" y="3" width="7" height="23" rx="1" fill="#B79CE0"/>
+    </g>
+    <text x="101" y="249.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.8" font-weight="bold" fill="#1E293B">Weights</text>
+    <text x="101" y="261.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.4" fill="#334155">w(c) &gt; 0</text>
+    <text x="101" y="272.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#64748B">Blast radius</text>
+  </g>
+
+  <!-- Connector Col 1 -> Col 2 -->
+  <line x1="134" y1="94" x2="148" y2="94" stroke="#1E293B" stroke-width="1.35" marker-end="url(#arr-blk)"/>
+  <line x1="134" y1="170" x2="148" y2="170" stroke="#1E293B" stroke-width="1.35" marker-end="url(#arr-blk)"/>
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 2 (SKY BLUE): CMFH Hypergraph & Sound Kernelization [x=150..294] -->
+  <!-- ======================================================================= -->
+  <g id="col2:cmfh">
+    <rect x="150" y="8" width="144" height="280" rx="8" fill="#F2F7FC" stroke="#9AC0E6" stroke-width="1.0"/>
+    <!-- Solid blue header banner -->
+    <path d="M 150 16 Q 150 8 158 8 L 286 8 Q 294 8 294 16 L 294 40 L 150 40 Z" fill="#6D9ED1"/>
+    <text x="222" y="21.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#FFFFFF">CMFH Hypergraph &amp;</text>
+    <text x="222" y="33.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#EFF6FF">Sound Kernelization</text>
+
+    <!-- Top dual-view cards: AWS IAM view vs K8s RBAC view -->
+    <rect x="156" y="47" width="63" height="63" rx="5" fill="#FFFFFF" stroke="#8EB7E0" stroke-width="0.85"/>
+    <text x="187.5" y="58.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.8" font-weight="bold" fill="#1E293B">AWS IAM</text>
+    <text x="187.5" y="67.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#475569">Meta-fact FULL</text>
+    <!-- Mini IAM delegation graph -->
+    <line x1="167" y1="89" x2="187.5" y2="80" stroke="#2B6CB0" stroke-width="1.0"/>
+    <line x1="167" y1="89" x2="187.5" y2="98" stroke="#2B6CB0" stroke-width="1.0"/>
+    <line x1="187.5" y1="80" x2="207" y2="89" stroke="#2B6CB0" stroke-width="1.0"/>
+    <line x1="187.5" y1="98" x2="207" y2="89" stroke="#2B6CB0" stroke-width="1.0"/>
+    <circle cx="167" cy="89" r="4.2" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.7"/>
+    <circle cx="187.5" cy="80" r="4.2" fill="#C4B5E0" stroke="#1E293B" stroke-width="0.7"/>
+    <circle cx="187.5" cy="98" r="4.2" fill="#F4C27F" stroke="#1E293B" stroke-width="0.7"/>
+    <circle cx="207" cy="89" r="4.6" fill="#E88B8B" stroke="#991B1B" stroke-width="0.8"/>
+
+    <rect x="225" y="47" width="63" height="63" rx="5" fill="#FFFFFF" stroke="#8EB7E0" stroke-width="0.85"/>
+    <text x="256.5" y="58.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.8" font-weight="bold" fill="#1E293B">K8s RBAC</text>
+    <text x="256.5" y="67.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#475569">AND-conjunction</text>
+    <!-- Mini K8s conjunctive AND hyperedge -->
+    <line x1="234" y1="80" x2="251" y2="89" stroke="#2B6CB0" stroke-width="1.0"/>
+    <line x1="234" y1="98" x2="251" y2="89" stroke="#2B6CB0" stroke-width="1.0"/>
+    <line x1="262" y1="89" x2="277" y2="89" stroke="#C0392B" stroke-width="1.15"/>
+    <circle cx="234" cy="80" r="3.9" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.7"/>
+    <circle cx="234" cy="98" r="3.9" fill="#F4C27F" stroke="#1E293B" stroke-width="0.7"/>
+    <circle cx="254" cy="89" r="8.6" fill="#DBEAFE" stroke="#2B6CB0" stroke-width="0.9"/>
+    <text x="254" y="91.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#1E40AF">AND</text>
+    <circle cx="279" cy="89" r="4.6" fill="#E88B8B" stroke="#991B1B" stroke-width="0.8"/>
+
+    <!-- Two downward arrows merging into Exact Fixed-Point Closure card -->
+    <line x1="187.5" y1="110" x2="187.5" y2="122" stroke="#1E293B" stroke-width="1.1" marker-end="url(#arr-blk)"/>
+    <line x1="256.5" y1="110" x2="256.5" y2="122" stroke="#1E293B" stroke-width="1.1" marker-end="url(#arr-blk)"/>
+
+    <!-- Middle card: Exact Unbounded Fixed-Point Closure -->
+    <rect x="156" y="124" width="132" height="71" rx="6" fill="#FFFFFF" stroke="#8EB7E0" stroke-width="0.9"/>
+    <text x="222" y="136.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.1" font-weight="bold" fill="#1E293B">Unbounded Fixed-Point</text>
+    <!-- Chain timeline visual -->
+    <line x1="166" y1="156" x2="278" y2="156" stroke="#1E293B" stroke-width="1.15" marker-end="url(#arr-blk)"/>
+    <circle cx="173" cy="156" r="4.5" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.8"/>
+    <circle cx="197" cy="156" r="4.5" fill="#C4B5E0" stroke="#1E293B" stroke-width="0.8"/>
+    <circle cx="221" cy="156" r="4.5" fill="#F4C27F" stroke="#1E293B" stroke-width="0.8"/>
+    <!-- Dashed H=6 cutoff line showing what bounded MaxSAT misses -->
+    <line x1="239" y1="143" x2="239" y2="168" stroke="#C0392B" stroke-width="1.05" stroke-dasharray="2.5,2"/>
+    <text x="239" y="176.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#C0392B">Fixed-H cap</text>
+    <circle cx="263" cy="156" r="5.0" fill="#E88B8B" stroke="#991B1B" stroke-width="0.9"/>
+    <text x="173" y="147.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.4" fill="#334155">S&#x2080;</text>
+    <text x="263" y="147.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.4" font-weight="bold" fill="#991B1B">T</text>
+    <text x="222" y="188.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.3" fill="#1E40AF">Exact closure (no H limit)</text>
+
+    <!-- Downward arrow into Kernelization card -->
+    <line x1="222" y1="195" x2="222" y2="207" stroke="#1E293B" stroke-width="1.2" marker-end="url(#arr-blk)"/>
+
+    <!-- Bottom card: Sound Kernelization -->
+    <rect x="156" y="209" width="132" height="70" rx="6" fill="#FFFFFF" stroke="#8EB7E0" stroke-width="0.9"/>
+    <text x="222" y="222" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.1" font-weight="bold" fill="#1E293B">Sound Kernelization</text>
+    <!-- Visual segmented control-reduction pills -->
+    <rect x="163" y="229" width="29" height="16" rx="2.5" fill="#CBD5E1" stroke="#64748B" stroke-width="0.7"/>
+    <text x="177.5" y="239.3" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#334155">Dead</text>
+    <rect x="195" y="229" width="32" height="16" rx="2.5" fill="#FCA5A5" stroke="#B91C1C" stroke-width="0.7"/>
+    <text x="211" y="239.3" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#7F1D1D">Forced</text>
+    <rect x="230" y="229" width="51" height="16" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.8"/>
+    <text x="264.0" y="239.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#1E3A8A">Active C</text>
+    <text x="264.6" y="240.8" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#1E3A8A">act</text>
+
+    <!-- Bottom pills showing prune / lock -->
+    <rect x="163" y="252" width="57" height="19" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="0.7"/>
+    <text x="191.5" y="263.8" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#334155">Prune &amp; Dom.</text>
+    <rect x="224" y="252" width="57" height="19" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="0.75"/>
+    <text x="256.5" y="263.3" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#0369A1">Lock F</text>
+    <text x="257.1" y="265.1" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#0369A1">lock</text>
+  </g>
+
+  <!-- Connector Col 2 -> Col 3 (feeds kernelized problem into CEGLI Master Solvers, zero crossings!) -->
+  <line x1="294" y1="156" x2="310" y2="156" stroke="#1E293B" stroke-width="1.35" marker-end="url(#arr-blk)"/>
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 3 (SAGE GREEN): CEGLI Lazy Interdiction Engine [x=312..511]      -->
+  <!-- ======================================================================= -->
+  <g id="col3:cegli">
+    <rect x="312" y="8" width="199" height="280" rx="8" fill="#F1F9F2" stroke="#9AC8A1" stroke-width="1.0"/>
+    <!-- Solid sage green header banner -->
+    <path d="M 312 16 Q 312 8 320 8 L 503 8 Q 511 8 511 16 L 511 40 L 312 40 Z" fill="#7DB084"/>
+    <text x="411.5" y="21.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#FFFFFF">Counterexample-Guided Lazy</text>
+    <text x="411.5" y="33.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#F0FDF4">Interdiction (CEGLI)</text>
+
+    <!-- TOP DASHED ZOOM-IN BOX: Witness Extraction & 1-Minimal Core Shrink -->
+    <rect x="322" y="47" width="179" height="69" rx="6" fill="#FFFFFF" stroke="#2E7D52" stroke-width="1.0" stroke-dasharray="4,2.5"/>
+    <text x="411.5" y="59.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.5" font-weight="bold" fill="#1E293B">Fixed-Point Witness &amp; 1-Minimal Core Shrink</text>
+    <!-- Visual escalation witness subgraph with minimal cut K highlighted -->
+    <line x1="340" y1="77" x2="368" y2="73" stroke="#94A3B8" stroke-width="0.9"/>
+    <line x1="340" y1="93" x2="368" y2="89" stroke="#1E293B" stroke-width="1.15"/>
+    <line x1="368" y1="73" x2="399" y2="81" stroke="#94A3B8" stroke-width="0.9"/>
+    <line x1="368" y1="89" x2="399" y2="81" stroke="#1E293B" stroke-width="1.15"/>
+    <line x1="399" y1="81" x2="432" y2="73" stroke="#C0392B" stroke-width="1.25"/>
+    <line x1="399" y1="81" x2="432" y2="91" stroke="#C0392B" stroke-width="1.25"/>
+    <line x1="432" y1="73" x2="462" y2="81" stroke="#C0392B" stroke-width="1.25"/>
+    <line x1="432" y1="91" x2="462" y2="81" stroke="#C0392B" stroke-width="1.25"/>
+    <circle cx="340" cy="77" r="4.0" fill="#CBD5E1" stroke="#475569" stroke-width="0.7"/>
+    <circle cx="340" cy="93" r="4.0" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.8"/>
+    <circle cx="368" cy="73" r="4.0" fill="#CBD5E1" stroke="#475569" stroke-width="0.7"/>
+    <circle cx="368" cy="89" r="4.0" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.8"/>
+    <!-- Highlighted shared bottleneck pivot node -->
+    <circle cx="399" cy="81" r="6.0" fill="#FDE047" stroke="#A16207" stroke-width="1.15"/>
+    <circle cx="432" cy="73" r="4.2" fill="#FCA5A5" stroke="#991B1B" stroke-width="0.8"/>
+    <circle cx="432" cy="91" r="4.2" fill="#FCA5A5" stroke="#991B1B" stroke-width="0.8"/>
+    <circle cx="462" cy="81" r="5.0" fill="#E88B8B" stroke="#991B1B" stroke-width="1.0"/>
+    <!-- Dashed red cut bar across minimal core -->
+    <line x1="415" y1="67" x2="415" y2="96" stroke="#C0392B" stroke-width="1.2" stroke-dasharray="2.5,2"/>
+    <rect x="372" y="98" width="86" height="13.5" rx="2.5" fill="#FEF3C7" stroke="#D97706" stroke-width="0.75"/>
+    <text x="415" y="107.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.3" font-weight="bold" fill="#78350F">1-Minimal Core K</text>
+    <text x="476" y="83.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.5" font-weight="bold" fill="#991B1B">T</text>
+
+    <!-- Diagonal green dashed zoom connectors to the two middle master-solver cards -->
+    <line x1="358" y1="116" x2="346" y2="128" stroke="#2E7D52" stroke-width="1.05" stroke-dasharray="3,2"/>
+    <line x1="465" y1="116" x2="477" y2="128" stroke="#2E7D52" stroke-width="1.05" stroke-dasharray="3,2"/>
+
+    <!-- MIDDLE LEFT CARD: CEGLI-Exact (BFS Disjoint Pack + Lazy ILP) -->
+    <rect x="319" y="129" width="90" height="74" rx="6" fill="#FFFFFF" stroke="#85B88C" stroke-width="0.9"/>
+    <text x="364" y="141" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.0" font-weight="bold" fill="#1E293B">CEGLI-Exact</text>
+    <text x="364" y="150.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#475569">BFS Pack + Lazy ILP</text>
+    <!-- Visual disjoint hitting-set cores K1, K2 with micro control dots -->
+    <circle cx="343" cy="174" r="14.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="0.95" stroke-dasharray="2.5,2"/>
+    <circle cx="335.5" cy="167" r="1.8" fill="#3B82F6"/>
+    <circle cx="350.5" cy="167.5" r="1.8" fill="#3B82F6"/>
+    <circle cx="343" cy="182.5" r="1.8" fill="#3B82F6"/>
+    <text x="343" y="176.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#1D4ED8">K&#x2081;</text>
+    <circle cx="385" cy="174" r="14.5" fill="#FEF2F2" stroke="#DC2626" stroke-width="0.95" stroke-dasharray="2.5,2"/>
+    <circle cx="377.5" cy="167" r="1.8" fill="#EF4444"/>
+    <circle cx="392.5" cy="167.5" r="1.8" fill="#EF4444"/>
+    <circle cx="385" cy="182.5" r="1.8" fill="#EF4444"/>
+    <text x="385" y="176.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#B91C1C">K&#x2082;</text>
+    <text x="364" y="198" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#1E293B">Exact global OPT</text>
+
+    <!-- MIDDLE RIGHT CARD: CEGLI-Dual (Dijkstra LP Sep + Restricted ILP) -->
+    <rect x="414" y="129" width="90" height="74" rx="6" fill="#FFFFFF" stroke="#85B88C" stroke-width="0.9"/>
+    <text x="459" y="141" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.0" font-weight="bold" fill="#1E293B">CEGLI-Dual</text>
+    <text x="459" y="150.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#475569">Dijkstra LP + R-ILP</text>
+    <!-- Monotonic minimization bound bars: LB <= OPT <= UB -->
+    <line x1="424" y1="186" x2="494" y2="186" stroke="#334155" stroke-width="1.0"/>
+    <rect x="428" y="173" width="16" height="13" rx="1.5" fill="#93C5FD"/>
+    <rect x="450" y="169" width="18" height="17" rx="1.5" fill="#6EE7B7"/>
+    <rect x="474" y="165" width="16" height="21" rx="1.5" fill="#FCA5A5"/>
+    <text x="436" y="170.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#1E40AF">LB</text>
+    <text x="459" y="166.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#065F46">OPT</text>
+    <text x="482" y="162.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#991B1B">UB</text>
+    <text x="459" y="198" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#1E293B">Certified gap UB/LB</text>
+
+    <!-- Bracket down into Bottom Verification Gate -->
+    <path d="M 364 203 L 364 211 L 459 211 L 459 203" fill="none" stroke="#1E293B" stroke-width="1.0"/>
+    <line x1="411.5" y1="211" x2="411.5" y2="222" stroke="#1E293B" stroke-width="1.2" marker-end="url(#arr-blk)"/>
+
+    <!-- BOTTOM WARM-GOLD CARD: Independent Forward Fixed-Point Gate -->
+    <rect x="319" y="224" width="185" height="55" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="0.95"/>
+    <!-- Logic / Shield Gate Icon on left -->
+    <g transform="translate(326,237)">
+      <path d="M 4 2 L 15 2 Q 24 2 24 13 Q 24 24 15 24 L 4 24 Z" fill="#FDE68A" stroke="#92400E" stroke-width="1.1"/>
+      <line x1="0" y1="8" x2="4" y2="8" stroke="#92400E" stroke-width="1.1"/>
+      <line x1="0" y1="18" x2="4" y2="18" stroke="#92400E" stroke-width="1.1"/>
+      <line x1="24" y1="13" x2="29" y2="13" stroke="#92400E" stroke-width="1.1"/>
+      <path d="M 9.5 13 L 13 16.5 L 18.5 9.5" fill="none" stroke="#15803D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="426" y="241.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.1" font-weight="bold" fill="#1E293B">Independent Fixed-Point Verifier</text>
+    <text x="426" y="255.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.3" fill="#334155">Safe iff zero paths reach T</text>
+    <text x="426" y="268.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#92400E">If unsafe: emit minimal cut K</text>
+  </g>
+
+  <!-- Connector Col 3 -> Col 4 -->
+  <line x1="511" y1="156" x2="525" y2="156" stroke="#1E293B" stroke-width="1.35" marker-end="url(#arr-blk)"/>
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 4 (WARM PEACH): Certified Hardening & Budgeted Output [x=527..633]-->
+  <!-- ======================================================================= -->
+  <g id="col4:output">
+    <rect x="527" y="8" width="106" height="222" rx="8" fill="#FDF7F2" stroke="#E5B796" stroke-width="1.0"/>
+    <!-- Solid peach header banner -->
+    <path d="M 527 16 Q 527 8 535 8 L 625 8 Q 633 8 633 16 L 633 40 L 527 40 Z" fill="#E09F72"/>
+    <text x="580" y="21.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.1" font-weight="bold" fill="#FFFFFF">Certified Hardening</text>
+    <text x="580" y="33.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#FFF7ED">&amp; Budgeted Output</text>
+
+    <!-- Top 3 crisp mini-icon cards -->
+    <rect x="531" y="47" width="30.5" height="45" rx="4" fill="#FFFFFF" stroke="#DFA47B" stroke-width="0.8"/>
+    <!-- Icon 1: Shielded patch -->
+    <path d="M 546.2 53 L 553.5 56 L 553.5 63 Q 553.5 69 546.2 72 Q 539 69 539 63 L 539 56 Z" fill="#DCFCE7" stroke="#15803D" stroke-width="0.9"/>
+    <path d="M 543.2 62.5 L 545.6 65 L 549.8 59.5" fill="none" stroke="#15803D" stroke-width="1.15"/>
+    <text x="546.2" y="85.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#1E293B">Patch S*</text>
+
+    <rect x="564.8" y="47" width="30.5" height="45" rx="4" fill="#FFFFFF" stroke="#DFA47B" stroke-width="0.8"/>
+    <!-- Icon 2: Monotonic LB <= OPT <= UB mini-bars -->
+    <rect x="569.5" y="62" width="5.2" height="11" rx="1" fill="#6D9ED1"/>
+    <rect x="577.4" y="58" width="5.2" height="15" rx="1" fill="#7DB084"/>
+    <rect x="585.3" y="55" width="5.2" height="18" rx="1" fill="#E88B8B"/>
+    <text x="580" y="85.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#1E293B">UB / LB</text>
+
+    <rect x="598.5" y="47" width="30.5" height="45" rx="4" fill="#FFFFFF" stroke="#DFA47B" stroke-width="0.8"/>
+    <!-- Icon 3: Budget Pareto curve with frontier points -->
+    <line x1="603" y1="73" x2="625" y2="73" stroke="#64748B" stroke-width="0.7"/>
+    <line x1="603" y1="73" x2="603" y2="54" stroke="#64748B" stroke-width="0.7"/>
+    <polyline points="604,71 609.5,64 616,58.5 623.5,55.5" fill="none" stroke="#1D4ED8" stroke-width="1.25"/>
+    <circle cx="609.5" cy="64" r="1.4" fill="#1D4ED8"/>
+    <circle cx="616" cy="58.5" r="1.4" fill="#1D4ED8"/>
+    <circle cx="623.5" cy="55.5" r="1.4" fill="#1D4ED8"/>
+    <text x="613.8" y="85.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" font-weight="bold" fill="#1E293B">Pareto</text>
+
+    <!-- Converging bracket arrow down -->
+    <path d="M 546.2 92 L 546.2 101 L 613.8 101 L 613.8 92" fill="none" stroke="#1E293B" stroke-width="1.0"/>
+    <line x1="580" y1="92" x2="580" y2="112" stroke="#1E293B" stroke-width="1.2" marker-end="url(#arr-blk)"/>
+
+    <!-- Middle card: Operational Action Synthesis -->
+    <rect x="533" y="114" width="94" height="38" rx="5" fill="#EDE9FE" stroke="#8B7BB8" stroke-width="0.9"/>
+    <text x="580" y="128.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.0" font-weight="bold" fill="#1E293B">Action Synthesis</text>
+    <text x="580" y="141.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#334155">Scope / Isolate / Revoke</text>
+
+    <!-- Arrow down -->
+    <line x1="580" y1="152" x2="580" y2="165" stroke="#1E293B" stroke-width="1.2" marker-end="url(#arr-blk)"/>
+
+    <!-- Bottom card: Hardened Cloud Graph (all red edges cut!) -->
+    <rect x="533" y="167" width="94" height="55" rx="5" fill="#FFFFFF" stroke="#B8C0CC" stroke-width="0.9"/>
+    <!-- Clean severed mini graph on left + label on right -->
+    <g transform="translate(537,177)">
+      <line x1="5" y1="10" x2="18" y2="6" stroke="#94A3B8" stroke-width="0.9"/>
+      <line x1="5" y1="24" x2="18" y2="26" stroke="#94A3B8" stroke-width="0.9"/>
+      <line x1="18" y1="6" x2="31" y2="16" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="2,2"/>
+      <line x1="18" y1="26" x2="31" y2="16" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="2,2"/>
+      <!-- Red X cuts -->
+      <path d="M 21.5 8 L 25.5 12 M 25.5 8 L 21.5 12" stroke="#C0392B" stroke-width="1.15"/>
+      <path d="M 21.5 20 L 25.5 24 M 25.5 20 L 21.5 24" stroke="#C0392B" stroke-width="1.15"/>
+      <circle cx="5" cy="10" r="3.5" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.7"/>
+      <circle cx="5" cy="24" r="3.5" fill="#7FB3E6" stroke="#1E293B" stroke-width="0.7"/>
+      <circle cx="18" cy="6" r="3.5" fill="#C4B5E0" stroke="#1E293B" stroke-width="0.7"/>
+      <circle cx="18" cy="26" r="3.5" fill="#F4C27F" stroke="#1E293B" stroke-width="0.7"/>
+      <circle cx="31" cy="16" r="4.5" fill="#BBF7D0" stroke="#15803D" stroke-width="0.9"/>
+    </g>
+    <text x="603" y="187" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.7" font-weight="bold" fill="#1E293B">Hardened</text>
+    <text x="603" y="198" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.7" font-weight="bold" fill="#1E293B">Policy</text>
+    <text x="603" y="211" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.3" font-weight="bold" fill="#15803D">0 paths</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-RIGHT LEGEND BOX                                                 -->
+  <!-- ======================================================================= -->
+  <g id="legend-box">
+    <rect x="527" y="238" width="106" height="50" rx="5" fill="#FFFFFF" stroke="#64748B" stroke-width="0.85"/>
+    <text x="533" y="249.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.8" font-weight="bold" fill="#1E293B">Legend:</text>
+    <line x1="532" y1="262" x2="549" y2="262" stroke="#1E293B" stroke-width="1.25" marker-end="url(#arr-blk)"/>
+    <text x="553" y="264.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#1E293B">Policy / witness flow</text>
+    <line x1="532" y1="276" x2="549" y2="276" stroke="#C0392B" stroke-width="1.25" stroke-dasharray="3.5,2" marker-end="url(#arr-red)"/>
+    <text x="553" y="278.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.2" fill="#1E293B">Lazy cut feedback K</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM DASHED FEEDBACK LOOP: Verifier -> CEGLI Master Solvers (0 cross) -->
+  <!-- ======================================================================= -->
+  <g id="feedback-loop">
+    <path d="M 465 279 L 465 302 L 303 302 L 303 185 L 318 185" fill="none" stroke="#C0392B" stroke-width="1.35" stroke-dasharray="4.5,2.5" marker-end="url(#arr-red)"/>
+    <rect x="331" y="294.5" width="110" height="14.5" rx="2" fill="#FFFFFF"/>
+    <text x="386" y="304.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.8" font-weight="bold" fill="#991B1B">Lazy minimal-core cuts K</text>
+  </g>
+</svg>

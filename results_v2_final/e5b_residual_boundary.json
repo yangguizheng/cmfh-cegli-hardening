@@ -1,0 +1,194 @@
+{
+  "e1_exact_timeouts": {
+    "unit": [
+      {
+        "task": "pt-36",
+        "n_controls": 1230,
+        "dual_cost": 58.0,
+        "dual_lb": 58.0,
+        "w_greedy": 115.0,
+        "mw_greedy": 210.0,
+        "mincut": 95.0
+      },
+      {
+        "task": "pt-43",
+        "n_controls": 4223,
+        "dual_cost": 213.0,
+        "dual_lb": 93.0,
+        "w_greedy": 945.0,
+        "mw_greedy": 521.0,
+        "mincut": 150.0
+      }
+    ],
+    "structural_disruption": [
+      {
+        "task": "pt-36",
+        "n_controls": 1230,
+        "dual_cost": 348.0,
+        "dual_lb": 300.2069,
+        "w_greedy": 327.0,
+        "mw_greedy": 959.0,
+        "mincut": 348.0
+      },
+      {
+        "task": "pt-43",
+        "n_controls": 4223,
+        "dual_cost": 1452.0,
+        "dual_lb": 470.0,
+        "w_greedy": 5168.0,
+        "mw_greedy": 5070.0,
+        "mincut": 1206.0
+      }
+    ]
+  },
+  "e1_horizon_unsafe_cases": [
+    {
+      "weight_mode": "unit",
+      "task": "pt-14",
+      "n_controls": 77,
+      "exact_opt_cost": 6.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 6.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 6.0
+    },
+    {
+      "weight_mode": "unit",
+      "task": "pt-25",
+      "n_controls": 115,
+      "exact_opt_cost": 17.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 17.0,
+      "maxsat_rc2_status": "OPTIMAL",
+      "maxsat_rc2_cost": 17.0
+    },
+    {
+      "weight_mode": "unit",
+      "task": "pt-39",
+      "n_controls": 222,
+      "exact_opt_cost": 21.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 21.0,
+      "maxsat_rc2_status": "OPTIMAL",
+      "maxsat_rc2_cost": 21.0
+    },
+    {
+      "weight_mode": "unit",
+      "task": "pt-49",
+      "n_controls": 88,
+      "exact_opt_cost": 6.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 5.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 5.0
+    },
+    {
+      "weight_mode": "unit",
+      "task": "pt-93",
+      "n_controls": 37,
+      "exact_opt_cost": 1.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 1.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 1.0
+    },
+    {
+      "weight_mode": "structural_disruption",
+      "task": "pt-14",
+      "n_controls": 77,
+      "exact_opt_cost": 20.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 18.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 18.0
+    },
+    {
+      "weight_mode": "structural_disruption",
+      "task": "pt-34",
+      "n_controls": 270,
+      "exact_opt_cost": 87.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 84.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 84.0
+    },
+    {
+      "weight_mode": "structural_disruption",
+      "task": "pt-39",
+      "n_controls": 222,
+      "exact_opt_cost": 100.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 100.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 100.0
+    },
+    {
+      "weight_mode": "structural_disruption",
+      "task": "pt-49",
+      "n_controls": 88,
+      "exact_opt_cost": 26.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 22.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 22.0
+    },
+    {
+      "weight_mode": "structural_disruption",
+      "task": "pt-57",
+      "n_controls": 57,
+      "exact_opt_cost": 29.0,
+      "mono_milp_status": "OPTIMAL",
+      "mono_milp_cost": 29.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 29.0
+    },
+    {
+      "weight_mode": "structural_disruption",
+      "task": "pt-78",
+      "n_controls": 627,
+      "exact_opt_cost": 23.0,
+      "mono_milp_status": "MEM_BLOWUP",
+      "mono_milp_cost": Infinity,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 15.0
+    },
+    {
+      "weight_mode": "structural_disruption",
+      "task": "pt-93",
+      "n_controls": 37,
+      "exact_opt_cost": 4.0,
+      "mono_milp_status": "HORIZON_UNSAFE",
+      "mono_milp_cost": 2.0,
+      "maxsat_rc2_status": "HORIZON_UNSAFE",
+      "maxsat_rc2_cost": 2.0
+    }
+  ],
+  "e4_nonzero_lp_integrality_gaps": [
+    {
+      "suite": "IAM-MultiAccount",
+      "scale": 12,
+      "seed": 33,
+      "n_nodes": 190,
+      "n_controls": 1187,
+      "exact_opt_cost": 340.0,
+      "dual_primal_cost": 340.0,
+      "dual_lp_lb": 338.0,
+      "true_gap_pct": 0.0,
+      "cert_gap_pct": 0.592,
+      "diagnosis": "Fractional LP integrality gap (primal solution achieves exact OPT)"
+    },
+    {
+      "suite": "IAM-MultiAccount",
+      "scale": 16,
+      "seed": 22,
+      "n_nodes": 235,
+      "n_controls": 1326,
+      "exact_opt_cost": 407.0,
+      "dual_primal_cost": 407.0,
+      "dual_lp_lb": 406.0,
+      "true_gap_pct": 0.0,
+      "cert_gap_pct": 0.246,
+      "diagnosis": "Fractional LP integrality gap (primal solution achieves exact OPT)"
+    }
+  ]
+}
